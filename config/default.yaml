@@ -1,0 +1,36 @@
+# GitHub Webhook Event Processing Pipeline Configuration
+# =====================================================
+#
+# Copy this file as config/local.yaml and fill in your values.
+# Environment variables override these settings.
+
+# GitHub App Configuration
+github:
+  app_id: ""                        # GitHub App ID
+  private_key: ""                   # Path to PEM file or inline PEM string
+  client_id: ""                     # GitHub App Client ID
+  webhook_secret: ""                # Webhook HMAC secret for signature verification
+
+# Bot Identification
+bot:
+  label: "openhands"                # Issue label that triggers the bot
+  mention: "@openhands"             # Mention pattern in comments
+
+# Server Configuration
+server:
+  host_url: "http://localhost:3000" # Base URL of the OpenHands server
+  conversation_api_url: "http://localhost:3000/api"  # Conversation API endpoint
+  session_api_key: ""               # API key for conversation server auth
+
+# Feature Flags
+features:
+  enable_solvability_analysis: true   # Run LLM solvability check before agent start
+  enable_v1_resolver: false           # Use V1 app conversation API
+  collect_interactions: false         # Persist webhook data for analytics
+
+# LLM Configuration (for solvability analysis)
+llm:
+  model: "gpt-4"                    # Model identifier
+  api_key: ""                       # LLM service API key
+  base_url: "https://api.openai.com/v1"  # LLM API base URL
+  solvability_timeout: 300.0        # Max seconds for solvability analysis

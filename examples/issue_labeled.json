@@ -1,0 +1,32 @@
+{
+  "action": "labeled",
+  "label": {
+    "id": 12345,
+    "name": "openhands",
+    "color": "0075ca"
+  },
+  "issue": {
+    "number": 42,
+    "title": "Fix authentication timeout on slow connections",
+    "body": "When connecting over a slow network, the authentication handshake times out after 5 seconds. The timeout should be configurable and default to 30 seconds.\n\n## Steps to Reproduce\n1. Set network throttling to 3G\n2. Attempt to log in\n3. Observe timeout error\n\n## Expected Behavior\nAuthentication should complete successfully on slow connections.",
+    "user": {
+      "login": "alice",
+      "id": 1001
+    },
+    "labels": [
+      {"name": "openhands"},
+      {"name": "bug"}
+    ]
+  },
+  "repository": {
+    "full_name": "example-org/example-repo",
+    "private": false
+  },
+  "sender": {
+    "login": "alice",
+    "id": 1001
+  },
+  "installation": {
+    "id": 98765
+  }
+}

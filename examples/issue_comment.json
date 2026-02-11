@@ -1,0 +1,31 @@
+{
+  "action": "created",
+  "comment": {
+    "id": 5678,
+    "body": "@openhands Can you take a look at this issue and suggest a fix?",
+    "user": {
+      "login": "bob",
+      "id": 1002
+    }
+  },
+  "issue": {
+    "number": 42,
+    "title": "Fix authentication timeout on slow connections",
+    "body": "When connecting over a slow network, the authentication handshake times out.",
+    "user": {
+      "login": "alice",
+      "id": 1001
+    }
+  },
+  "repository": {
+    "full_name": "example-org/example-repo",
+    "private": false
+  },
+  "sender": {
+    "login": "bob",
+    "id": 1002
+  },
+  "installation": {
+    "id": 98765
+  }
+}
